@@ -129,9 +129,8 @@ We got a much information from it as follows:
 - The output buffer will overrided in the request buffer
 - The output buffer also must have `0x3A0` size alignment per module
 
-Now lets time to code, as we define structure for the payload:
-
-(This is defined in [mhyprot.hpp#L62](https://github.com/kkent030315/evil-mhyprot-cli/blob/main/src/mhyprot.hpp#L62) as well.)
+Definition of structure for the payload be like:
+(This is defined in [mhyprot.hpp](https://github.com/kkent030315/evil-mhyprot-cli/blob/main/src/mhyprot.hpp) as well.)
 
 ```cpp
 typedef struct _MHYPROT_ENUM_PROCESS_MODULES_REQUEST
@@ -146,9 +145,14 @@ By:
 ```cpp
 if (uVar1_ControlCode == 0x82054000) {
 	uVar6 = GetModuleListByProcessId_FUN_000126d0
-		(*(uint *)puVar3_RequestContext, 				// process id
-		(longlong)(uint *)((longlong)puVar3_RequestContext + 4), 	// out buffer, the output will be stored with overriding max count...
-		*(uint *)((longlong)puVar3_RequestContext + 4) 			// max count
+                // process id
+		(*(uint *)puVar3_RequestContext,
+
+                // out buffer, the output will be stored with overriding max count...
+		(longlong)(uint *)((longlong)puVar3_RequestContext + 4),
+
+                // max count
+		*(uint *)((longlong)puVar3_RequestContext + 4)
 		);
 	iVar3 = (int)uVar6;
 }
