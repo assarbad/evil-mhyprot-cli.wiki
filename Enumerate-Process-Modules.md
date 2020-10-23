@@ -1,4 +1,4 @@
-So the driver has a lots of commands that make us advantage.  
+The driver has a lots of commands that make us advantage.  
 In this case, we are able to enumerate modules that loaded in the target process by process id and a number which specifies we want to get.
 
 I'll explain herewith below how I made it managed to work it with reverse engineering.  
