@@ -48,7 +48,7 @@ Here is the ioctl handlers, found the `0x83064000`(`MHYPROT_IOCTL_READ_KERNEL_ME
 
 ![](https://github.com/kkent030315/evil-mhyprot-cli/raw/main/images/image02.png)
 
-Call map:  
+# Call map
   
 As I defined as `DWORD result` in [mhyprot.hpp](https://github.com/kkent030315/evil-mhyprot-cli/blob/main/src/mhyprot.hpp) the first 4bytes is result.  
 I can guess it's a `NTSTATUS` as it typedef'ed as `typedef LONG NTSTATUS` natively and the dispathers return types are `NTSTATUS` and the result will directly be got stored from it.
