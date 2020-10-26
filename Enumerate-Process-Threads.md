@@ -5,7 +5,7 @@ to read kernel memory, we are already able to do it through this vulnerable driv
 I'll explain how I made managed to work it with reverse engineering.  
 
 First of all, the driver has a function that executes `ZwQuerySystemInformation`.  
-Here is a block found on ioctl handler subroutine:
+Here is a block found on ioctl handler subroutine (is in the encryption-dedicated IOCTL handler function):
 
 ```asm
 PAGE:FFFFF800188CD77E loc_FFFFF800188CD77E:                   ; CODE XREF: sub_FFFFF800188CD6E0+8C↑j
