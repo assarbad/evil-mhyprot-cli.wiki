@@ -106,7 +106,7 @@ and the `sub_FFFFF800188C36A8` is in `.text` segment:
 .text:FFFFF800188C3779 sub_FFFFF800188C36B0 endp
 ```
 
-Since this IOCTL handler has payload encryption measure, we have to encrypt the payload.
+Since this IOCTL handler has payload encryption measure, we have to encrypt the payload.  
 And the structure for the request will be like:
 
 ```cpp
