@@ -1,6 +1,6 @@
 There are so many IOCTL commands and the `MHYPROT_IOCTL_READ_KERNEL_MEMORY` what I defined in [mhyprot.hpp](https://github.com/kkent030315/evil-mhyprot-cli/blob/main/src/mhyprot.hpp) can be found as follows:
 
-```cpp
+```asm
 PAGE:FFFFF800188CD7A9 loc_FFFFF800188CD7A9:                   ; CODE XREF: sub_FFFFF800188CD6E0+BA↑j
 PAGE:FFFFF800188CD7A9                 cmp     ecx, 83064000h  ; MHYPROT_IOCTL_READ_KERNEL_MEMORY
 PAGE:FFFFF800188CD7AF                 jnz     short loc_FFFFF800188CD7C8
@@ -12,7 +12,7 @@ PAGE:FFFFF800188CD7BC                 call    sub_FFFFF800188C63A8 // <-
 
 And the `sub_FFFFF800188C63A8` is like:
 
-```cpp
+```asm
 .text:FFFFF800188C63A8 sub_FFFFF800188C63A8 proc near          ; CODE XREF: sub_FFFFF800188CD6E0+DC↓p
 .text:FFFFF800188C63A8                                         ; DATA XREF: .upx0:FFFFF800189F2EE4↓o
 .text:FFFFF800188C63A8
