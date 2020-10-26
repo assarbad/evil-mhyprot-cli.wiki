@@ -1,4 +1,5 @@
 The driver has a vulnerable ioctl code for terminating process, with a specific process id.  
+It eventually calls `ZwTerminateProcess` in the vulnerable driver context (ring-0).  
 
 The ioctl code is `0x81034000` as you can see:
 
