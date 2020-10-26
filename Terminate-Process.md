@@ -3,12 +3,12 @@ It eventually calls `ZwTerminateProcess` in the vulnerable driver context (ring-
 
 The ioctl code is `0x81034000` as you can see:
 
-```cpp
+```asm
 PAGE:FFFFF800188CD0F9                 cmp     ebx, 81034000h
 PAGE:FFFFF800188CD0FF                 jz      short loc_FFFFF800188CD16C
 ```
 
-```cpp
+```asm
 PAGE:FFFFF800188CD16C loc_FFFFF800188CD16C:                   ; CODE XREF: sub_FFFFF800188CD000+FF↑j
 PAGE:FFFFF800188CD16C                 mov     rax, [rsp+30h]
 PAGE:FFFFF800188CD171                 mov     ecx, [rax]
@@ -18,7 +18,7 @@ PAGE:FFFFF800188CD178                 and     dword ptr [rbp+1D0h+arg_20], 0
 
 and the `sub_FFFFF800188C36A8` is in `.text` segment:
 
-```cpp
+```asm
 .text:FFFFF800188C36B0 sub_FFFFF800188C36B0 proc near          ; CODE XREF: sub_FFFFF800188C36A8↑j
 .text:FFFFF800188C36B0                                         ; sub_FFFFF800188C4600+27↓p
 .text:FFFFF800188C36B0                                         ; DATA XREF: ...
