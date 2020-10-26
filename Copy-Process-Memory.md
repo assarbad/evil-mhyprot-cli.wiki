@@ -71,9 +71,9 @@ bool __fastcall sub_FFFFF800188C4214(_DWORD *a1_rw_request, _DWORD *a2_returnsiz
 }
 ```
 
-Finally we are at the root of the tree:
+Finally we are at the root of the tree, this is in the packed segment and is in encryption-dedicated IOCTL handler function:
 
-```cpp
+```asm
 PAGE:FFFFF800188CD303 loc_FFFFF800188CD303:                   ; CODE XREF: sub_FFFFF800188CD000+2C7↑j
 PAGE:FFFFF800188CD303                 and     dword ptr [rbp+1D0h+arg_20], 0
 PAGE:FFFFF800188CD30A                 lea     rdx, [rbp+1D0h+arg_20]
