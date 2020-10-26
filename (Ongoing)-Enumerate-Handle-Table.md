@@ -10,7 +10,8 @@ PAGE:FFFFF800188CD2E2                 mov     ecx, [rax]
 PAGE:FFFFF800188CD2E4                 call    sub_FFFFF800188C35B0 // <- [SearchForHandleTableByProcessId_FUN_000135b0]
 ```
 
-As you can see the IOCTL code is `0x81094000`.
+As you can see the IOCTL code is `0x81094000`.  
+Also the function `SearchForHandleTableByProcessId_FUN_000135b0` is like:
 
 ```cpp
 ulonglong SearchForHandleTableByProcessId_FUN_000135b0
