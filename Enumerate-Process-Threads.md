@@ -7,7 +7,7 @@ I'll explain how I made managed to work it with reverse engineering.
 First of all, the driver has a function that executes `ZwQuerySystemInformation`.  
 Here is a block found on ioctl handler subroutine:
 
-```cpp
+```asm
 PAGE:FFFFF800188CD77E loc_FFFFF800188CD77E:                   ; CODE XREF: sub_FFFFF800188CD6E0+8C↑j
 PAGE:FFFFF800188CD77E                 cmp     ecx, 83024000h
 PAGE:FFFFF800188CD784                 jnz     short loc_FFFFF800188CD794
