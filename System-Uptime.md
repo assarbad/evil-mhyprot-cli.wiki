@@ -2,7 +2,7 @@ The driver ioctl implements getting system uptime as follows:
 
 It eventually calls `KeQueryTimeIncrement` which could get system uptime in nanoseconds.
 
-```cpp
+```asm
 PAGE:FFFFF800188CD737 loc_FFFFF800188CD737:                   ; CODE XREF: sub_FFFFF800188CD6E0+38↑j
 PAGE:FFFFF800188CD737                 lea     eax, [rcx+7FEEC000h]
 PAGE:FFFFF800188CD73D                 mov     edx, 80134000h
@@ -20,7 +20,7 @@ PAGE:FFFFF800188CD75A                 mov     [rdi], eax // *(unsigned int*)req_
 
 and the `sub_FFFFF800188C2314` is:
 
-```cpp
+```asm
 .text:FFFFF800188C2314 sub_FFFFF800188C2314 proc near          ; CODE XREF: sub_FFFFF800188C141C+C↑p
 .text:FFFFF800188C2314                                         ; sub_FFFFF800188C5C0C+38↓p ...
 .text:FFFFF800188C2314                 sub     rsp, 28h
