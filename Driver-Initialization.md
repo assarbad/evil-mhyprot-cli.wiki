@@ -1,6 +1,6 @@
 The `MHYPROT_IOCTL_INITIALIZE` what I defined in [mhyprot.hpp](https://github.com/kkent030315/evil-mhyprot-cli/blob/main/src/mhyprot.hpp) can be found as follows:
 
-```cpp
+```asm
 PAGE:FFFFF800188CD8FD loc_FFFFF800188CD8FD:                   ; CODE XREF: sub_FFFFF800188CD6E0+213↑j
 PAGE:FFFFF800188CD8FD                 cmp     ecx, 80034000h  ; MHYPROT_IOCTL_INITIALIZE
 PAGE:FFFFF800188CD903                 jnz     short loc_FFFFF800188CD984
@@ -24,7 +24,7 @@ PAGE:FFFFF800188CD951                 mov     ebx, 7
 
 and the `sub_FFFFF800188C301C` is look like:
 
-```cpp
+```asm
 .text:FFFFF800188C301C ; =============== S U B R O U T I N E =======================================
 .text:FFFFF800188C301C
 .text:FFFFF800188C301C
