@@ -100,7 +100,7 @@ request_ioctl(0x81094000, &payload, sizeof(payload));
 ...
 ```
 
-the result is exact same as what I excepted, the `if` statement must be returned with **failure**.  
+the result is exact same as what I expected, the `if` statement must be returned with **failure**.  
 I still do not know what is a purpose of this function but I guess it's a kind of a way to check out that the all of processes do not have the game's process handle.
 
 I'll drop some related function here:  
